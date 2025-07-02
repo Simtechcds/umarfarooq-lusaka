@@ -58,6 +58,7 @@ export default {
 				},
 				'hunter-green': '#1D3C34',
 				'warm-gold': '#D4AF37',
+				'dark-gold': '#B8941F',
 				'slate-gray': '#1F2937',
 				'soft-white': '#F9FAFB',
 			},

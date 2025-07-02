@@ -7,22 +7,23 @@ const HeroSection = () => {
       <div 
         className="absolute inset-0 bg-cover bg-center bg-no-repeat"
         style={{
-          backgroundImage: `url('/lovable-uploads/7c71a141-def9-4f05-a3f2-a0d5617d9d39.png')`,
+          backgroundImage: `url('/lovable-uploads/fda11d80-0eec-459f-b2c9-d2874c51dc68.png')`,
+          opacity: 0.5
         }}
       >
-        <div className="absolute inset-0 bg-gradient-to-b from-black/40 via-black/20 to-black/40" />
+        <div className="absolute inset-0 bg-gradient-to-b from-black/20 via-black/10 to-black/20" />
       </div>
       
-      <div className="relative z-10 text-center text-white px-6 animate-fade-in">
-        <h1 className="text-5xl md:text-7xl font-bold mb-6 text-shadow font-poppins">
+      <div className="relative z-10 text-center text-white px-4 md:px-6 animate-fade-in">
+        <h1 className="text-4xl md:text-5xl lg:text-7xl font-bold mb-6 text-shadow font-poppins">
           MASJID E UMAR AL-FAROOQ
         </h1>
-        <div className="glass-effect rounded-2xl px-8 py-4 mb-8 border-3 border-white/30 inline-block">
-          <p className="text-xl md:text-2xl font-light text-warm-gold font-poppins">
+        <div className="glass-effect-enhanced rounded-2xl px-6 md:px-8 py-4 mb-8 border-3 border-dark-gold inline-block">
+          <p className="text-lg md:text-xl lg:text-2xl font-light text-dark-gold font-poppins">
             Illuminating Lusaka Since 1997
           </p>
         </div>
-        <div className="flex items-center justify-center space-x-2 text-lg font-poppins">
+        <div className="flex items-center justify-center space-x-2 text-base md:text-lg font-poppins">
           <span>Chakwala Rd, Lusaka – Plus Code: H7GQ+4C8</span>
         </div>
       </div>

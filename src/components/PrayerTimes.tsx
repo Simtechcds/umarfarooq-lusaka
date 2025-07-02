@@ -1,6 +1,6 @@
 
 import React, { useState, useEffect } from 'react';
-import { Clock, Calendar, MapPin } from 'lucide-react';
+import { Clock } from 'lucide-react';
 
 const PrayerTimes = () => {
   const [currentTime, setCurrentTime] = useState(new Date());
@@ -57,26 +57,26 @@ const PrayerTimes = () => {
   };
 
   return (
-    <section id="prayers" className="py-20 bg-gradient-to-b from-soft-white to-gray-50">
-      <div className="container mx-auto px-6">
+    <section id="prayers" className="py-12 md:py-20 bg-gradient-to-b from-soft-white to-gray-50">
+      <div className="container mx-auto px-4 md:px-6">
         {/* Large Countdown Block */}
-        <div className="max-w-4xl mx-auto mb-12">
-          <div className="glass-effect rounded-2xl p-8 shadow-xl border-4 border-hunter-green/20">
-            <div className="flex justify-between items-start mb-6 text-sm text-slate-gray">
+        <div className="max-w-4xl mx-auto mb-8 md:mb-12">
+          <div className="glass-effect rounded-2xl p-6 md:p-8 shadow-xl border-3 border-hunter-green">
+            <div className="flex flex-col sm:flex-row justify-between items-start mb-6 text-sm text-slate-gray">
               <div>
-                <div className="font-medium">Today</div>
-                <div>{today.toLocaleDateString('en-US', { day: 'numeric', month: 'numeric', year: 'numeric' })}</div>
+                <div className="font-medium font-poppins">Today</div>
+                <div className="font-poppins">{today.toLocaleDateString('en-US', { day: 'numeric', month: 'numeric', year: 'numeric' })}</div>
               </div>
-              <div className="text-right">
-                <div className="font-medium">Hijri</div>
-                <div>15 Rajab 1446</div>
+              <div className="text-left sm:text-right mt-2 sm:mt-0">
+                <div className="font-medium font-poppins">Hijri</div>
+                <div className="font-poppins">15 Rajab 1446</div>
               </div>
             </div>
             
             <div className="text-center">
               <div className="flex items-center justify-center mb-4">
-                <Clock className="w-8 h-8 text-hunter-green mr-3" />
-                <span className="text-5xl md:text-6xl font-bold text-hunter-green font-poppins">
+                <Clock className="w-6 md:w-8 h-6 md:h-8 text-hunter-green mr-3" />
+                <span className="text-3xl md:text-5xl lg:text-6xl font-bold text-hunter-green font-poppins">
                   {currentTime.toLocaleTimeString('en-US', { 
                     hour12: true, 
                     hour: '2-digit', 
@@ -86,48 +86,37 @@ const PrayerTimes = () => {
                 </span>
               </div>
               
-              <div className="text-2xl md:text-3xl font-semibold text-warm-gold font-poppins mb-6">
+              <div className="text-xl md:text-2xl lg:text-3xl font-semibold text-warm-gold font-poppins mb-6">
                 Next {nextPrayer} in {timeUntilNext}
-              </div>
-              
-              <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                <button className="flex items-center justify-center space-x-2 bg-hunter-green text-white py-3 px-6 rounded-xl font-medium hover:bg-hunter-green/90 transition-colors border-3 border-hunter-green">
-                  <MapPin className="w-5 h-5" />
-                  <span>View Location</span>
-                </button>
-                <button className="flex items-center justify-center space-x-2 bg-hunter-green text-white py-3 px-6 rounded-xl font-medium hover:bg-hunter-green/90 transition-colors border-3 border-hunter-green">
-                  <Calendar className="w-5 h-5" />
-                  <span>Today's Prayer Times</span>
-                </button>
               </div>
             </div>
           </div>
         </div>
 
-        <div className="text-center mb-12">
-          <h2 className="text-4xl font-bold text-hunter-green mb-4 font-poppins">
+        <div className="text-center mb-8 md:mb-12">
+          <h2 className="text-3xl md:text-4xl font-bold text-hunter-green mb-4 font-poppins">
             Daily Salaah Times
           </h2>
-          <p className="text-xl text-slate-gray mb-2">Jama'ah Schedule</p>
-          <p className="text-lg text-warm-gold font-medium font-poppins">
+          <p className="text-lg md:text-xl text-slate-gray mb-2 font-poppins">Jama'ah Schedule</p>
+          <p className="text-base md:text-lg text-warm-gold font-medium font-poppins">
             Today: {today.toLocaleDateString('en-US', options)} | 25 Dhul Hijjah 1446
           </p>
         </div>
 
         <div className="max-w-4xl mx-auto">
-          <div className="glass-effect rounded-2xl p-8 shadow-xl border-3 border-hunter-green/20">
-            <div className="grid grid-cols-1 md:grid-cols-5 gap-6">
+          <div className="glass-effect rounded-2xl p-6 md:p-8 shadow-xl border-3 border-hunter-green">
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4 md:gap-6">
               {prayers.map((prayer, index) => (
                 <div 
                   key={prayer.name}
-                  className={`text-center p-6 rounded-xl transition-all duration-300 hover:scale-105 border-3 ${
+                  className={`text-center p-4 md:p-6 rounded-xl transition-all duration-300 hover:scale-105 border-3 ${
                     nextPrayer === prayer.name 
                       ? 'bg-warm-gold text-white shadow-lg border-warm-gold' 
                       : 'bg-white/50 hover:bg-white/70 border-hunter-green/20'
                   }`}
                 >
-                  <h3 className="font-semibold text-lg mb-2 font-poppins">{prayer.name}</h3>
-                  <p className={`text-2xl font-bold font-poppins ${
+                  <h3 className="font-semibold text-base md:text-lg mb-2 font-poppins">{prayer.name}</h3>
+                  <p className={`text-xl md:text-2xl font-bold font-poppins ${
                     nextPrayer === prayer.name ? 'text-white' : 'text-hunter-green'
                   }`}>
                     {prayer.time}

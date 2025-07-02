@@ -28,23 +28,23 @@ const Navigation = () => {
     <nav className={`fixed top-0 w-full z-50 transition-all duration-300 ${
       isScrolled ? 'glass-effect shadow-lg' : 'bg-transparent'
     }`}>
-      <div className="container mx-auto px-6 py-4">
+      <div className="container mx-auto px-4 md:px-6 py-4">
         <div className="flex items-center justify-between">
           <div className="flex items-center space-x-3">
-            <div className="w-10 h-10 bg-hunter-green rounded-full flex items-center justify-center">
-              <span className="text-warm-gold font-bold text-lg">🕌</span>
+            <div className="w-8 md:w-10 h-8 md:h-10 bg-warm-gold rounded-full flex items-center justify-center">
+              <span className="text-hunter-green font-bold text-base md:text-lg">M</span>
             </div>
-            <div className="text-hunter-green font-semibold text-lg">
+            <div className="text-hunter-green font-semibold text-base md:text-lg font-poppins">
               Masjid E Umar al-Farooq
             </div>
           </div>
           
-          <div className="hidden md:flex items-center space-x-8">
+          <div className="hidden md:flex items-center space-x-6 lg:space-x-8">
             {navItems.map((item) => (
               <button
                 key={item.id}
                 onClick={() => scrollToSection(item.id)}
-                className="text-hunter-green hover:text-warm-gold transition-colors duration-200 font-medium relative group"
+                className="text-hunter-green hover:text-warm-gold transition-colors duration-200 font-medium relative group font-poppins"
               >
                 {item.label}
                 <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-warm-gold transition-all duration-300 group-hover:w-full" />

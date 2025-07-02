@@ -1,5 +1,6 @@
 
 import React from 'react';
+import { Calendar } from 'lucide-react';
 
 const TaqweemSection = () => {
   const taqweemTimes = [
@@ -16,37 +17,40 @@ const TaqweemSection = () => {
   ];
 
   return (
-    <section id="taqweem" className="py-20 bg-gradient-to-b from-gray-50 to-soft-white">
-      <div className="container mx-auto px-6">
-        <div className="text-center mb-12">
-          <h2 className="text-4xl font-bold text-hunter-green mb-4">
-            🌙 Taqweem Timetable – Lusaka
-          </h2>
-          <p className="text-xl text-slate-gray">For Spiritual Awareness & Fasting Guidance</p>
+    <section id="taqweem" className="py-12 md:py-20 bg-gradient-to-b from-gray-50 to-soft-white">
+      <div className="container mx-auto px-4 md:px-6">
+        <div className="text-center mb-8 md:mb-12">
+          <div className="flex items-center justify-center mb-4">
+            <Calendar className="w-6 md:w-8 h-6 md:h-8 text-hunter-green mr-3" />
+            <h2 className="text-3xl md:text-4xl font-bold text-hunter-green font-poppins">
+              Taqweem Timetable – Lusaka
+            </h2>
+          </div>
+          <p className="text-lg md:text-xl text-slate-gray font-poppins">For Spiritual Awareness & Fasting Guidance</p>
         </div>
 
         <div className="max-w-4xl mx-auto">
-          <div className="glass-effect rounded-2xl p-8 shadow-xl mb-8">
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div className="glass-effect rounded-2xl p-6 md:p-8 shadow-xl mb-6 md:mb-8 border-3 border-hunter-green">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-6">
               {taqweemTimes.map((item, index) => (
                 <div 
                   key={index}
-                  className="flex justify-between items-center p-4 bg-white/50 rounded-xl hover:bg-white/70 transition-all duration-200"
+                  className="flex justify-between items-center p-3 md:p-4 bg-white/50 rounded-xl hover:bg-white/70 transition-all duration-200 border-3 border-hunter-green/10"
                 >
-                  <span className="font-medium text-slate-gray">{item.event}</span>
-                  <span className="font-bold text-xl text-hunter-green">{item.time}</span>
+                  <span className="font-medium text-slate-gray font-poppins text-sm md:text-base">{item.event}</span>
+                  <span className="font-bold text-lg md:text-xl text-hunter-green font-poppins">{item.time}</span>
                 </div>
               ))}
             </div>
           </div>
 
           <div className="text-center space-y-4">
-            <button className="bg-gradient-to-r from-hunter-green to-warm-gold text-white px-8 py-4 rounded-xl font-semibold shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105">
-              🔗 Download Monthly PDF Taqweem
+            <button className="bg-dark-gold text-white px-6 md:px-8 py-3 md:py-4 rounded-xl font-semibold shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105 border-3 border-dark-gold font-poppins">
+              Download Monthly PDF Taqweem
             </button>
             
-            <p className="text-sm text-slate-gray bg-white/70 backdrop-blur-sm rounded-lg p-4 inline-block">
-              🕋 <strong>Note:</strong> For exact prayer times, follow masjid Jama'ah timings.
+            <p className="text-xs md:text-sm text-slate-gray bg-white/70 backdrop-blur-sm rounded-lg p-4 inline-block font-poppins">
+              <strong>Note:</strong> For exact prayer times, follow masjid Jama'ah timings.
             </p>
           </div>
         </div>

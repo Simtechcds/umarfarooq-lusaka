@@ -1,6 +1,6 @@
 
 import React, { useState } from 'react';
-import { MapPin, Clock, Calendar } from 'lucide-react';
+import { MapPin, Calendar, Phone } from 'lucide-react';
 
 const ContactSection = () => {
   const [formData, setFormData] = useState({
@@ -24,26 +24,29 @@ const ContactSection = () => {
   };
 
   return (
-    <section id="contact" className="py-20 bg-white">
-      <div className="container mx-auto px-6">
-        <div className="text-center mb-12">
-          <h2 className="text-4xl font-bold text-hunter-green mb-4 font-poppins">
-            Visit & Contact
-          </h2>
-          <p className="text-xl text-slate-gray font-poppins">Let's Stay Connected</p>
+    <section id="contact" className="py-12 md:py-20 bg-white">
+      <div className="container mx-auto px-4 md:px-6">
+        <div className="text-center mb-8 md:mb-12">
+          <div className="flex items-center justify-center mb-4">
+            <Phone className="w-6 md:w-8 h-6 md:h-8 text-hunter-green mr-3" />
+            <h2 className="text-3xl md:text-4xl font-bold text-hunter-green font-poppins">
+              Visit & Contact
+            </h2>
+          </div>
+          <p className="text-lg md:text-xl text-slate-gray font-poppins">Let's Stay Connected</p>
         </div>
 
-        <div className="max-w-6xl mx-auto">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
+        <div className="max-w-6xl mx-auto border-3 border-hunter-green rounded-2xl p-6 md:p-8 glass-effect">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 md:gap-12">
             <div className="space-y-8">
-              <div className="glass-effect rounded-xl p-8 shadow-lg border-3 border-hunter-green/20">
-                <h3 className="text-2xl font-semibold text-hunter-green mb-6 font-poppins">
+              <div className="glass-effect rounded-xl p-6 md:p-8 shadow-lg border-3 border-hunter-green/20">
+                <h3 className="text-xl md:text-2xl font-semibold text-hunter-green mb-6 font-poppins">
                   Location & Details
                 </h3>
                 
                 <div className="space-y-4">
                   <div className="flex items-start space-x-3">
-                    <MapPin className="w-6 h-6 text-warm-gold mt-1" />
+                    <MapPin className="w-5 md:w-6 h-5 md:h-6 text-warm-gold mt-1" />
                     <div>
                       <p className="font-semibold text-slate-gray font-poppins">Address:</p>
                       <p className="text-slate-gray font-poppins">Chakwala Rd, Lusaka</p>
@@ -51,7 +54,7 @@ const ContactSection = () => {
                   </div>
                   
                   <div className="flex items-start space-x-3">
-                    <MapPin className="w-6 h-6 text-warm-gold mt-1" />
+                    <MapPin className="w-5 md:w-6 h-5 md:h-6 text-warm-gold mt-1" />
                     <div>
                       <p className="font-semibold text-slate-gray font-poppins">Plus Code:</p>
                       <p className="text-slate-gray font-poppins">H7GQ+4C8</p>
@@ -59,7 +62,7 @@ const ContactSection = () => {
                   </div>
                   
                   <div className="flex items-start space-x-3">
-                    <Calendar className="w-6 h-6 text-warm-gold mt-1" />
+                    <Calendar className="w-5 md:w-6 h-5 md:h-6 text-warm-gold mt-1" />
                     <div>
                       <p className="font-semibold text-slate-gray font-poppins">Established:</p>
                       <p className="text-slate-gray font-poppins">December 26, 1997</p>
@@ -75,8 +78,8 @@ const ContactSection = () => {
               </div>
             </div>
 
-            <div className="glass-effect rounded-xl p-8 shadow-lg border-3 border-hunter-green/20">
-              <h3 className="text-2xl font-semibold text-hunter-green mb-6 font-poppins">
+            <div className="glass-effect rounded-xl p-6 md:p-8 shadow-lg border-3 border-hunter-green/20">
+              <h3 className="text-xl md:text-2xl font-semibold text-hunter-green mb-6 font-poppins">
                 Send Us a Message
               </h3>
               
@@ -88,7 +91,7 @@ const ContactSection = () => {
                     placeholder="Your Name"
                     value={formData.name}
                     onChange={handleInputChange}
-                    className="w-full p-4 border-3 border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-warm-gold focus:border-warm-gold transition-all duration-200 font-poppins"
+                    className="w-full p-3 md:p-4 border-3 border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-warm-gold focus:border-warm-gold transition-all duration-200 font-poppins"
                     required
                   />
                 </div>
@@ -100,7 +103,7 @@ const ContactSection = () => {
                     placeholder="Your Email"
                     value={formData.email}
                     onChange={handleInputChange}
-                    className="w-full p-4 border-3 border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-warm-gold focus:border-warm-gold transition-all duration-200 font-poppins"
+                    className="w-full p-3 md:p-4 border-3 border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-warm-gold focus:border-warm-gold transition-all duration-200 font-poppins"
                     required
                   />
                 </div>
@@ -112,14 +115,14 @@ const ContactSection = () => {
                     rows={5}
                     value={formData.message}
                     onChange={handleInputChange}
-                    className="w-full p-4 border-3 border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-warm-gold focus:border-warm-gold transition-all duration-200 resize-none font-poppins"
+                    className="w-full p-3 md:p-4 border-3 border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-warm-gold focus:border-warm-gold transition-all duration-200 resize-none font-poppins"
                     required
                   />
                 </div>
                 
                 <button
                   type="submit"
-                  className="w-full bg-hunter-green text-white py-4 rounded-xl font-semibold shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105 border-3 border-hunter-green font-poppins"
+                  className="w-full bg-hunter-green text-white py-3 md:py-4 rounded-xl font-semibold shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105 border-3 border-hunter-green font-poppins"
                 >
                   Send Message
                 </button>

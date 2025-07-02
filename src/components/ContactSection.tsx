@@ -1,5 +1,6 @@
 
 import React, { useState } from 'react';
+import { MapPin, Clock, Calendar } from 'lucide-react';
 
 const ContactSection = () => {
   const [formData, setFormData] = useState({
@@ -26,76 +27,56 @@ const ContactSection = () => {
     <section id="contact" className="py-20 bg-white">
       <div className="container mx-auto px-6">
         <div className="text-center mb-12">
-          <h2 className="text-4xl font-bold text-hunter-green mb-4">
-            📞 Visit & Contact
+          <h2 className="text-4xl font-bold text-hunter-green mb-4 font-poppins">
+            Visit & Contact
           </h2>
-          <p className="text-xl text-slate-gray">Let's Stay Connected</p>
+          <p className="text-xl text-slate-gray font-poppins">Let's Stay Connected</p>
         </div>
 
         <div className="max-w-6xl mx-auto">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
             <div className="space-y-8">
-              <div className="glass-effect rounded-xl p-8 shadow-lg">
-                <h3 className="text-2xl font-semibold text-hunter-green mb-6">
+              <div className="glass-effect rounded-xl p-8 shadow-lg border-3 border-hunter-green/20">
+                <h3 className="text-2xl font-semibold text-hunter-green mb-6 font-poppins">
                   Location & Details
                 </h3>
                 
                 <div className="space-y-4">
                   <div className="flex items-start space-x-3">
-                    <span className="text-warm-gold text-xl">📍</span>
+                    <MapPin className="w-6 h-6 text-warm-gold mt-1" />
                     <div>
-                      <p className="font-semibold text-slate-gray">Address:</p>
-                      <p className="text-slate-gray">Chakwala Rd, Lusaka</p>
+                      <p className="font-semibold text-slate-gray font-poppins">Address:</p>
+                      <p className="text-slate-gray font-poppins">Chakwala Rd, Lusaka</p>
                     </div>
                   </div>
                   
                   <div className="flex items-start space-x-3">
-                    <span className="text-warm-gold text-xl">📌</span>
+                    <MapPin className="w-6 h-6 text-warm-gold mt-1" />
                     <div>
-                      <p className="font-semibold text-slate-gray">Plus Code:</p>
-                      <p className="text-slate-gray">H7GQ+4C8</p>
+                      <p className="font-semibold text-slate-gray font-poppins">Plus Code:</p>
+                      <p className="text-slate-gray font-poppins">H7GQ+4C8</p>
                     </div>
                   </div>
                   
                   <div className="flex items-start space-x-3">
-                    <span className="text-warm-gold text-xl">🕌</span>
+                    <Calendar className="w-6 h-6 text-warm-gold mt-1" />
                     <div>
-                      <p className="font-semibold text-slate-gray">Established:</p>
-                      <p className="text-slate-gray">December 26, 1997</p>
+                      <p className="font-semibold text-slate-gray font-poppins">Established:</p>
+                      <p className="text-slate-gray font-poppins">December 26, 1997</p>
                     </div>
                   </div>
                 </div>
 
                 <div className="mt-6 pt-6 border-t border-gray-200">
-                  <button className="w-full bg-hunter-green text-white py-3 rounded-xl font-semibold hover:bg-opacity-90 transition-all duration-200">
-                    🗺️ View on Google Maps
-                  </button>
-                </div>
-              </div>
-
-              <div className="glass-effect rounded-xl p-8 shadow-lg">
-                <h3 className="text-xl font-semibold text-hunter-green mb-4">
-                  Connect With Us
-                </h3>
-                <div className="space-y-3">
-                  <button className="w-full flex items-center justify-center space-x-3 bg-green-500 text-white py-3 rounded-xl font-medium hover:bg-green-600 transition-colors">
-                    <span>💬</span>
-                    <span>WhatsApp Group</span>
-                  </button>
-                  <button className="w-full flex items-center justify-center space-x-3 bg-blue-600 text-white py-3 rounded-xl font-medium hover:bg-blue-700 transition-colors">
-                    <span>📘</span>
-                    <span>Facebook</span>
-                  </button>
-                  <button className="w-full flex items-center justify-center space-x-3 bg-red-600 text-white py-3 rounded-xl font-medium hover:bg-red-700 transition-colors">
-                    <span>📺</span>
-                    <span>YouTube</span>
+                  <button className="w-full bg-hunter-green text-white py-3 rounded-xl font-semibold hover:bg-opacity-90 transition-all duration-200 border-3 border-hunter-green font-poppins">
+                    View on Google Maps
                   </button>
                 </div>
               </div>
             </div>
 
-            <div className="glass-effect rounded-xl p-8 shadow-lg">
-              <h3 className="text-2xl font-semibold text-hunter-green mb-6">
+            <div className="glass-effect rounded-xl p-8 shadow-lg border-3 border-hunter-green/20">
+              <h3 className="text-2xl font-semibold text-hunter-green mb-6 font-poppins">
                 Send Us a Message
               </h3>
               
@@ -107,7 +88,7 @@ const ContactSection = () => {
                     placeholder="Your Name"
                     value={formData.name}
                     onChange={handleInputChange}
-                    className="w-full p-4 border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-warm-gold transition-all duration-200"
+                    className="w-full p-4 border-3 border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-warm-gold focus:border-warm-gold transition-all duration-200 font-poppins"
                     required
                   />
                 </div>
@@ -119,7 +100,7 @@ const ContactSection = () => {
                     placeholder="Your Email"
                     value={formData.email}
                     onChange={handleInputChange}
-                    className="w-full p-4 border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-warm-gold transition-all duration-200"
+                    className="w-full p-4 border-3 border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-warm-gold focus:border-warm-gold transition-all duration-200 font-poppins"
                     required
                   />
                 </div>
@@ -131,14 +112,14 @@ const ContactSection = () => {
                     rows={5}
                     value={formData.message}
                     onChange={handleInputChange}
-                    className="w-full p-4 border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-warm-gold transition-all duration-200 resize-none"
+                    className="w-full p-4 border-3 border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-warm-gold focus:border-warm-gold transition-all duration-200 resize-none font-poppins"
                     required
                   />
                 </div>
                 
                 <button
                   type="submit"
-                  className="w-full bg-gradient-to-r from-hunter-green to-warm-gold text-white py-4 rounded-xl font-semibold shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105"
+                  className="w-full bg-hunter-green text-white py-4 rounded-xl font-semibold shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105 border-3 border-hunter-green font-poppins"
                 >
                   Send Message
                 </button>

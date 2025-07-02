@@ -14,14 +14,15 @@ const HeroSection = () => {
       </div>
       
       <div className="relative z-10 text-center text-white px-6 animate-fade-in">
-        <h1 className="text-5xl md:text-7xl font-bold mb-6 text-shadow">
+        <h1 className="text-5xl md:text-7xl font-bold mb-6 text-shadow font-poppins">
           MASJID E UMAR AL-FAROOQ
         </h1>
-        <p className="text-xl md:text-2xl font-light mb-8 text-warm-gold">
-          Illuminating Lusaka Since 1997
-        </p>
-        <div className="flex items-center justify-center space-x-2 text-lg">
-          <span>📍</span>
+        <div className="glass-effect rounded-2xl px-8 py-4 mb-8 border-3 border-white/30 inline-block">
+          <p className="text-xl md:text-2xl font-light text-warm-gold font-poppins">
+            Illuminating Lusaka Since 1997
+          </p>
+        </div>
+        <div className="flex items-center justify-center space-x-2 text-lg font-poppins">
           <span>Chakwala Rd, Lusaka – Plus Code: H7GQ+4C8</span>
         </div>
       </div>

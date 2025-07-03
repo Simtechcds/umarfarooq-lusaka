@@ -57,8 +57,23 @@ const PrayerTimes = () => {
   };
 
   return (
-    <section id="prayers" className="py-12 md:py-20 bg-gradient-to-b from-soft-white to-gray-50">
-      <div className="container mx-auto px-4 md:px-6">
+    <section 
+      id="prayers" 
+      className="py-12 md:py-20 relative"
+      style={{
+        backgroundImage: `url('/lovable-uploads/287be8ef-ecb1-45b3-99a6-fd753a4702c8.png')`,
+        backgroundSize: 'cover',
+        backgroundPosition: 'center',
+        backgroundRepeat: 'repeat'
+      }}
+    >
+      <div 
+        className="absolute inset-0" 
+        style={{
+          backgroundColor: 'rgba(249, 250, 251, 0.5)'
+        }}
+      />
+      <div className="container mx-auto px-4 md:px-6 relative z-10">
         {/* Large Countdown Block */}
         <div className="max-w-4xl mx-auto mb-8 md:mb-12">
           <div className="glass-effect rounded-2xl p-6 md:p-8 shadow-xl border-3 border-hunter-green">

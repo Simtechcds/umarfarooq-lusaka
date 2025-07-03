@@ -18,8 +18,8 @@ const HeroSection = () => {
         <h1 className="text-4xl md:text-5xl lg:text-7xl font-bold mb-6 text-shadow font-poppins">
           MASJID E UMAR AL-FAROOQ
         </h1>
-        <div className="glass-effect-enhanced rounded-2xl px-6 md:px-8 py-4 mb-8 border-3 border-dark-gold inline-block">
-          <p className="text-lg md:text-xl lg:text-2xl font-light text-dark-gold font-poppins">
+        <div className="glass-effect-enhanced rounded-2xl px-6 md:px-8 py-4 mb-8 border-3 border-dark-yellow inline-block">
+          <p className="text-lg md:text-xl lg:text-2xl font-light text-dark-yellow font-poppins">
             Illuminating Lusaka Since 1997
           </p>
         </div>

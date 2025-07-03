@@ -1,4 +1,3 @@
-
 import React from 'react';
 import { Calendar } from 'lucide-react';
 
@@ -17,8 +16,23 @@ const TaqweemSection = () => {
   ];
 
   return (
-    <section id="taqweem" className="py-12 md:py-20 bg-gradient-to-b from-gray-50 to-soft-white">
-      <div className="container mx-auto px-4 md:px-6">
+    <section 
+      id="taqweem" 
+      className="py-12 md:py-20 relative"
+      style={{
+        backgroundImage: `url('/lovable-uploads/287be8ef-ecb1-45b3-99a6-fd753a4702c8.png')`,
+        backgroundSize: 'cover',
+        backgroundPosition: 'center',
+        backgroundRepeat: 'repeat'
+      }}
+    >
+      <div 
+        className="absolute inset-0" 
+        style={{
+          backgroundColor: 'rgba(249, 250, 251, 0.5)'
+        }}
+      />
+      <div className="container mx-auto px-4 md:px-6 relative z-10">
         <div className="text-center mb-8 md:mb-12">
           <div className="flex items-center justify-center mb-4">
             <Calendar className="w-6 md:w-8 h-6 md:h-8 text-hunter-green mr-3" />

@@ -78,11 +78,11 @@ const PrayerTimes = () => {
         <div className="max-w-4xl mx-auto mb-8 md:mb-12">
           <div className="glass-effect rounded-2xl p-6 md:p-8 shadow-xl border-3 border-hunter-green">
             <div className="flex flex-col sm:flex-row justify-between items-start mb-6 text-sm text-slate-gray">
-              <div>
+              <div className="glass-effect-enhanced rounded-lg px-3 py-2 border border-white/30">
                 <div className="font-medium font-poppins">Today</div>
                 <div className="font-poppins">{today.toLocaleDateString('en-US', { day: 'numeric', month: 'numeric', year: 'numeric' })}</div>
               </div>
-              <div className="text-left sm:text-right mt-2 sm:mt-0">
+              <div className="text-left sm:text-right mt-2 sm:mt-0 glass-effect-enhanced rounded-lg px-3 py-2 border border-white/30">
                 <div className="font-medium font-poppins">Hijri</div>
                 <div className="font-poppins">15 Rajab 1446</div>
               </div>
@@ -101,8 +101,10 @@ const PrayerTimes = () => {
                 </span>
               </div>
               
-              <div className="text-xl md:text-2xl lg:text-3xl font-semibold text-warm-gold font-poppins mb-6">
-                Next {nextPrayer} in {timeUntilNext}
+              <div className="glass-effect-enhanced rounded-xl px-4 py-2 border border-white/30 inline-block">
+                <div className="text-xl md:text-2xl lg:text-3xl font-semibold text-amber-700 font-poppins">
+                  Next {nextPrayer} in {timeUntilNext}
+                </div>
               </div>
             </div>
           </div>
@@ -112,10 +114,12 @@ const PrayerTimes = () => {
           <h2 className="text-3xl md:text-4xl font-bold text-hunter-green mb-4 font-poppins">
             Daily Salaah Times
           </h2>
-          <p className="text-lg md:text-xl text-slate-gray mb-2 font-poppins">Jama'ah Schedule</p>
-          <p className="text-base md:text-lg text-warm-gold font-medium font-poppins">
-            Today: {today.toLocaleDateString('en-US', options)} | 25 Dhul Hijjah 1446
-          </p>
+          <p className="text-lg md:text-xl text-slate-gray mb-2 font-poppins">Iqamah Times</p>
+          <div className="glass-effect-enhanced rounded-xl px-4 py-2 border border-white/30 inline-block">
+            <p className="text-base md:text-lg text-amber-700 font-medium font-poppins">
+              Today: {today.toLocaleDateString('en-US', options)} | 25 Dhul Hijjah 1446
+            </p>
+          </div>
         </div>
 
         <div className="max-w-4xl mx-auto">

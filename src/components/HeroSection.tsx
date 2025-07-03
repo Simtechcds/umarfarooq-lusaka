@@ -7,7 +7,7 @@ const HeroSection = () => {
       <div 
         className="absolute inset-0 bg-cover bg-center bg-no-repeat"
         style={{
-          backgroundImage: `url('/lovable-uploads/fda11d80-0eec-459f-b2c9-d2874c51dc68.png')`,
+          backgroundImage: `url('/lovable-uploads/959c4b38-dd93-422f-9abe-900e137f1e8f.png')`,
           opacity: 0.5
         }}
       >
@@ -15,9 +15,11 @@ const HeroSection = () => {
       </div>
       
       <div className="relative z-10 text-center text-white px-4 md:px-6 animate-fade-in">
-        <h1 className="text-4xl md:text-5xl lg:text-7xl font-bold mb-6 text-shadow font-poppins">
-          MASJID E UMAR AL-FAROOQ
-        </h1>
+        <div className="border-3 border-white/30 rounded-3xl p-6 md:p-8 mb-6 glass-effect-enhanced">
+          <h1 className="text-4xl md:text-5xl lg:text-7xl font-bold mb-6 text-shadow font-poppins">
+            MASJID E UMAR AL-FAROOQ
+          </h1>
+        </div>
         <div className="glass-effect-enhanced rounded-2xl px-6 md:px-8 py-4 mb-8 border-3 border-dark-yellow inline-block">
           <p className="text-lg md:text-xl lg:text-2xl font-light text-dark-yellow font-poppins">
             Illuminating Lusaka Since 1997

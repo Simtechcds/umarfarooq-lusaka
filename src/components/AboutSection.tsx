@@ -1,6 +1,5 @@
 
 import React from 'react';
-import { Users, Heart, BookOpen } from 'lucide-react';
 
 const AboutSection = () => {
   return (
@@ -29,7 +28,7 @@ const AboutSection = () => {
 
             <div className="flex justify-center">
               <img 
-                src="/lovable-uploads/0ee83bf6-cb70-4d01-99a7-a2ceccdf1d99.png" 
+                src="/lovable-uploads/1336ee2b-08da-42ba-92f6-7345c96aaea0.png" 
                 alt="Masjid Interior" 
                 className="rounded-2xl shadow-xl w-full max-w-md object-cover border-3 border-hunter-green"
               />
@@ -88,32 +87,6 @@ const AboutSection = () => {
                   Serving the Ummah Since 1997
                 </div>
               </div>
-            </div>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8">
-            <div className="text-center p-4 md:p-6 glass-effect rounded-xl hover:bg-white/70 transition-all duration-300 border-3 border-hunter-green/20">
-              <Users className="w-8 md:w-12 h-8 md:h-12 text-warm-gold mx-auto mb-3 md:mb-4" />
-              <h3 className="font-semibold text-base md:text-lg mb-2 text-hunter-green font-poppins">Community Hub</h3>
-              <p className="text-sm md:text-base text-slate-gray font-poppins">
-                Bringing together Muslims from diverse backgrounds in worship and fellowship
-              </p>
-            </div>
-
-            <div className="text-center p-4 md:p-6 glass-effect rounded-xl hover:bg-white/70 transition-all duration-300 border-3 border-hunter-green/20">
-              <Heart className="w-8 md:w-12 h-8 md:h-12 text-warm-gold mx-auto mb-3 md:mb-4" />
-              <h3 className="font-semibold text-base md:text-lg mb-2 text-hunter-green font-poppins">Social Services</h3>
-              <p className="text-sm md:text-base text-slate-gray font-poppins">
-                Supporting the less fortunate through charity drives and community outreach
-              </p>
-            </div>
-
-            <div className="text-center p-4 md:p-6 glass-effect rounded-xl hover:bg-white/70 transition-all duration-300 border-3 border-hunter-green/20">
-              <BookOpen className="w-8 md:w-12 h-8 md:h-12 text-warm-gold mx-auto mb-3 md:mb-4" />
-              <h3 className="font-semibold text-base md:text-lg mb-2 text-hunter-green font-poppins">Islamic Education</h3>
-              <p className="text-sm md:text-base text-slate-gray font-poppins">
-                Providing Quranic studies and Islamic knowledge for all ages
-              </p>
             </div>
           </div>
         </div>

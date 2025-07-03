@@ -15,11 +15,10 @@ const HeroSection = () => {
       </div>
       
       <div className="relative z-10 text-center text-white px-4 md:px-6 animate-fade-in">
-        <div className="glass-effect-enhanced rounded-3xl p-6 md:p-8 mb-6">
-          <h1 className="text-4xl md:text-5xl lg:text-7xl font-bold mb-6 font-poppins text-stroke">
-            MASJID E UMAR AL-FAROOQ
-          </h1>
-        </div>
+        <h1 className="text-4xl md:text-5xl lg:text-7xl font-bold mb-6 font-poppins text-stroke">
+          MASJID E UMAR AL-FAROOQ
+        </h1>
+        
         <div className="glass-effect-enhanced rounded-2xl px-6 md:px-8 py-4 mb-8 border-3 border-dark-yellow inline-block">
           <p className="text-lg md:text-xl lg:text-2xl font-light text-dark-yellow font-poppins">
             Illuminating Lusaka Since 1997

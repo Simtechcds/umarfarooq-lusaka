@@ -8,15 +8,15 @@ const HeroSection = () => {
         className="absolute inset-0 bg-cover bg-center bg-no-repeat"
         style={{
           backgroundImage: `url('/lovable-uploads/959c4b38-dd93-422f-9abe-900e137f1e8f.png')`,
-          opacity: 0.5
+          opacity: 0.9
         }}
       >
         <div className="absolute inset-0 bg-gradient-to-b from-black/20 via-black/10 to-black/20" />
       </div>
       
       <div className="relative z-10 text-center text-white px-4 md:px-6 animate-fade-in">
-        <div className="border-3 border-white/30 rounded-3xl p-6 md:p-8 mb-6 glass-effect-enhanced">
-          <h1 className="text-4xl md:text-5xl lg:text-7xl font-bold mb-6 text-shadow font-poppins">
+        <div className="glass-effect-enhanced rounded-3xl p-6 md:p-8 mb-6">
+          <h1 className="text-4xl md:text-5xl lg:text-7xl font-bold mb-6 font-poppins text-stroke">
             MASJID E UMAR AL-FAROOQ
           </h1>
         </div>

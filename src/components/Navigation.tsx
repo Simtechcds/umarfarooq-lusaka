@@ -31,7 +31,7 @@ const Navigation = () => {
       <div className="container mx-auto px-4 md:px-6 py-4">
         <div className="flex items-center justify-between">
           <div className="flex items-center space-x-3">
-            <div className="w-8 md:w-10 h-8 md:h-10 bg-warm-gold rounded-full flex items-center justify-center">
+            <div className="w-8 md:w-10 h-8 md:h-10 bg-yellow-500 rounded-full flex items-center justify-center shadow-lg">
               <span className="text-hunter-green font-bold text-base md:text-lg">M</span>
             </div>
             <div className="text-hunter-green font-semibold text-base md:text-lg font-poppins">

@@ -1,19 +1,28 @@
-
 import React from 'react';
 import { Calendar } from 'lucide-react';
 
 const TaqweemSection = () => {
-  // Updated to match the new JSON structure
+  // Function to calculate sunset time (Maghrib minus 3 minutes)
+  const calculateSunsetTime = (maghribTime: string): string => {
+    const [hours, minutes] = maghribTime.split(':').map(Number);
+    const totalMinutes = hours * 60 + minutes - 3;
+    const sunsetHours = Math.floor(totalMinutes / 60);
+    const sunsetMinutes = totalMinutes % 60;
+    return `${sunsetHours.toString().padStart(2, '0')}:${sunsetMinutes.toString().padStart(2, '0')}`;
+  };
+
+  // Updated to match the new JSON structure with updated headers
   const taqweemTimes = [
     { event: 'Suhoor Ends', time: '05:12' },
-    { event: 'Fajr', time: '05:17' },
+    { event: 'Fajr Starts', time: '05:17' },
     { event: 'Sunrise Starts', time: '06:34' },
     { event: 'Ishraaq', time: '06:46' },
     { event: 'Zawaal Starts', time: '12:08' },
     { event: 'Zuhr Starts', time: '12:14' },
-    { event: 'Asr (H)', time: '16:11' },
+    { event: 'Asr Awwal', time: '16:11' },
+    { event: 'Sunset', time: calculateSunsetTime('17:50') },
     { event: 'Maghrib', time: '17:50' },
-    { event: 'Isha (H)', time: '19:04' }
+    { event: 'Esha Awwal', time: '19:04' }
   ];
 
   return (
@@ -27,6 +36,7 @@ const TaqweemSection = () => {
         backgroundRepeat: 'repeat'
       }}
     >
+      
       <div 
         className="absolute inset-0" 
         style={{

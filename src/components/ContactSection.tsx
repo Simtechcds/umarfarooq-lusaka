@@ -34,11 +34,11 @@ const ContactSection = () => {
         </div>
 
         <div className={`transition-all duration-300 overflow-hidden ${isOpen ? 'max-h-screen opacity-100' : 'max-h-0 opacity-0'}`}>
-          <div className="max-w-6xl mx-auto border-3 border-hunter-green rounded-2xl p-4 md:p-8 glass-effect">
-            <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 md:gap-12">
-              <div className="space-y-6 md:space-y-8">
-                <div className="glass-effect rounded-xl p-4 md:p-6 shadow-lg border-3 border-hunter-green/20">
-                  <h3 className="text-lg md:text-2xl font-semibold text-hunter-green mb-4 md:mb-6 font-poppins">
+          <div className="max-w-6xl mx-auto border-3 border-hunter-green rounded-2xl p-3 sm:p-4 md:p-8 glass-effect">
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-4 sm:gap-6 md:gap-12">
+              <div className="space-y-4 sm:space-y-6 md:space-y-8">
+                <div className="glass-effect rounded-xl p-3 sm:p-4 md:p-6 shadow-lg border-3 border-hunter-green/20">
+                  <h3 className="text-lg md:text-2xl font-semibold text-hunter-green mb-3 sm:mb-4 md:mb-6 font-poppins">
                     Location & Details
                   </h3>
                   
@@ -68,7 +68,7 @@ const ContactSection = () => {
                     </div>
                   </div>
 
-                  <div className="mt-4 md:mt-6 pt-4 md:pt-6 border-t border-gray-200">
+                  <div className="mt-3 sm:mt-4 md:mt-6 pt-3 sm:pt-4 md:pt-6 border-t border-gray-200">
                     <button className="w-full bg-hunter-green text-white py-2 md:py-3 rounded-xl font-semibold hover:bg-opacity-90 transition-all duration-200 border-3 border-hunter-green font-poppins text-sm md:text-base">
                       View on Google Maps
                     </button>
@@ -76,17 +76,17 @@ const ContactSection = () => {
                 </div>
               </div>
 
-              <div className="glass-effect rounded-xl p-4 md:p-6 shadow-lg border-3 border-hunter-green/20">
-                <h3 className="text-lg md:text-2xl font-semibold text-hunter-green mb-4 md:mb-6 font-poppins">
+              <div className="glass-effect rounded-xl p-3 sm:p-4 md:p-6 shadow-lg border-3 border-hunter-green/20">
+                <h3 className="text-lg md:text-2xl font-semibold text-hunter-green mb-3 sm:mb-4 md:mb-6 font-poppins">
                   Contact Information
                 </h3>
                 
-                <div className="space-y-4 md:space-y-6">
+                <div className="space-y-3 sm:space-y-4 md:space-y-6">
                   <div className="flex items-start space-x-3">
                     <Mail className="w-5 md:w-6 h-5 md:h-6 text-warm-gold mt-1 flex-shrink-0" />
                     <div className="min-w-0 flex-1">
                       <p className="font-semibold text-slate-gray font-poppins mb-1 text-sm md:text-base">Email</p>
-                      <p className="text-slate-gray font-poppins text-xs md:text-base break-all leading-relaxed">alkahafpublications@gmail.com</p>
+                      <p className="text-slate-gray font-poppins text-xs sm:text-sm md:text-base break-words">alkahafpublications@gmail.com</p>
                     </div>
                   </div>
                   
@@ -115,11 +115,11 @@ const ContactSection = () => {
                   </div>
                 </div>
 
-                <div className="mt-6 md:mt-8 pt-4 md:pt-6 border-t border-gray-200">
-                  <div className="flex flex-col gap-3">
+                <div className="mt-4 sm:mt-6 md:mt-8 pt-3 sm:pt-4 md:pt-6 border-t border-gray-200">
+                  <div className="flex flex-col gap-2 sm:gap-3">
                     <a 
                       href="mailto:alkahafpublications@gmail.com"
-                      className="bg-hunter-green text-white py-2 md:py-3 px-3 md:px-4 rounded-xl font-semibold hover:bg-opacity-90 transition-all duration-200 border-3 border-hunter-green font-poppins text-center text-xs md:text-base"
+                      className="bg-hunter-green text-white py-2 sm:py-2.5 md:py-3 px-2 sm:px-3 md:px-4 rounded-xl font-semibold hover:bg-opacity-90 transition-all duration-200 border-3 border-hunter-green font-poppins text-center text-xs sm:text-sm md:text-base"
                     >
                       Send Email
                     </a>
@@ -127,7 +127,7 @@ const ContactSection = () => {
                       href="https://wa.me/260777542408"
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="bg-green-600 text-white py-2 md:py-3 px-3 md:px-4 rounded-xl font-semibold hover:bg-green-700 transition-all duration-200 border-3 border-green-600 font-poppins text-center text-xs md:text-base"
+                      className="bg-green-600 text-white py-2 sm:py-2.5 md:py-3 px-2 sm:px-3 md:px-4 rounded-xl font-semibold hover:bg-green-700 transition-all duration-200 border-3 border-green-600 font-poppins text-center text-xs sm:text-sm md:text-base"
                     >
                       WhatsApp
                     </a>

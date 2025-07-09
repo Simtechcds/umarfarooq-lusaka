@@ -86,7 +86,7 @@ const ContactSection = () => {
                     <Mail className="w-5 md:w-6 h-5 md:h-6 text-warm-gold mt-1 flex-shrink-0" />
                     <div className="min-w-0 flex-1">
                       <p className="font-semibold text-slate-gray font-poppins mb-1 text-sm md:text-base">Email</p>
-                      <p className="text-slate-gray font-poppins break-all text-sm md:text-base">alkahafpublications@gmail.com</p>
+                      <p className="text-slate-gray font-poppins text-xs md:text-base break-all leading-relaxed">alkahafpublications@gmail.com</p>
                     </div>
                   </div>
                   
@@ -119,7 +119,7 @@ const ContactSection = () => {
                   <div className="flex flex-col gap-3">
                     <a 
                       href="mailto:alkahafpublications@gmail.com"
-                      className="bg-hunter-green text-white py-2 md:py-3 px-4 rounded-xl font-semibold hover:bg-opacity-90 transition-all duration-200 border-3 border-hunter-green font-poppins text-center text-sm md:text-base"
+                      className="bg-hunter-green text-white py-2 md:py-3 px-3 md:px-4 rounded-xl font-semibold hover:bg-opacity-90 transition-all duration-200 border-3 border-hunter-green font-poppins text-center text-xs md:text-base"
                     >
                       Send Email
                     </a>
@@ -127,7 +127,7 @@ const ContactSection = () => {
                       href="https://wa.me/260777542408"
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="bg-green-600 text-white py-2 md:py-3 px-4 rounded-xl font-semibold hover:bg-green-700 transition-all duration-200 border-3 border-green-600 font-poppins text-center text-sm md:text-base"
+                      className="bg-green-600 text-white py-2 md:py-3 px-3 md:px-4 rounded-xl font-semibold hover:bg-green-700 transition-all duration-200 border-3 border-green-600 font-poppins text-center text-xs md:text-base"
                     >
                       WhatsApp
                     </a>

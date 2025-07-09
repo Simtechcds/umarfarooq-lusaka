@@ -1,5 +1,6 @@
+
 import React from 'react';
-import { Calendar } from 'lucide-react';
+import { Calendar, Download } from 'lucide-react';
 
 const TaqweemSection = () => {
   // Function to calculate sunset time (Maghrib minus 3 minutes)
@@ -24,6 +25,13 @@ const TaqweemSection = () => {
     { event: 'Maghrib', time: '17:50' },
     { event: 'Esha Awwal', time: '19:04' }
   ];
+
+  const handleDownload = (fileName: string) => {
+    const link = document.createElement('a');
+    link.href = `/PDF/${fileName}`;
+    link.download = fileName;
+    link.click();
+  };
 
   return (
     <section 
@@ -70,9 +78,23 @@ const TaqweemSection = () => {
           </div>
 
           <div className="text-center space-y-4">
-            <button className="bg-dark-gold text-white px-6 md:px-8 py-3 md:py-4 rounded-xl font-semibold shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105 border-3 border-dark-gold font-poppins">
-              Download Monthly PDF Taqweem
-            </button>
+            <div className="flex flex-col sm:flex-row gap-4 justify-center">
+              <button 
+                onClick={() => handleDownload('Lusaka Times.pdf')}
+                className="bg-dark-gold text-white px-6 md:px-8 py-3 md:py-4 rounded-xl font-semibold shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105 border-3 border-dark-gold font-poppins flex items-center justify-center gap-2"
+              >
+                <Download className="w-4 h-4" />
+                Download Yearly PDF Lusaka Taqweem
+              </button>
+              
+              <button 
+                onClick={() => handleDownload('MASJID-E-UMAR.pdf')}
+                className="bg-hunter-green text-white px-6 md:px-8 py-3 md:py-4 rounded-xl font-semibold shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105 border-3 border-hunter-green font-poppins flex items-center justify-center gap-2"
+              >
+                <Download className="w-4 h-4" />
+                Download Yearly PDF Musjid Times
+              </button>
+            </div>
             
             <p className="text-xs md:text-sm text-slate-gray bg-white/70 backdrop-blur-sm rounded-lg p-4 inline-block font-poppins">
               <strong>Note:</strong> For exact prayer times, follow masjid Iqamah timings.

@@ -1,28 +1,9 @@
 
 import React, { useState } from 'react';
-import { MapPin, Calendar, Phone, ChevronDown, ChevronUp } from 'lucide-react';
+import { MapPin, Calendar, Phone, ChevronDown, ChevronUp, Mail, MessageCircle } from 'lucide-react';
 
 const ContactSection = () => {
   const [isOpen, setIsOpen] = useState(false);
-  const [formData, setFormData] = useState({
-    name: '',
-    email: '',
-    message: ''
-  });
-
-  const handleInputChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
-    setFormData({
-      ...formData,
-      [e.target.name]: e.target.value
-    });
-  };
-
-  const handleSubmit = (e: React.FormEvent) => {
-    e.preventDefault();
-    console.log('Form submitted:', formData);
-    // Reset form
-    setFormData({ name: '', email: '', message: '' });
-  };
 
   return (
     <section id="contact" className="py-12 md:py-20 bg-white">
@@ -99,53 +80,61 @@ const ContactSection = () => {
 
               <div className="glass-effect rounded-xl p-6 md:p-8 shadow-lg border-3 border-hunter-green/20">
                 <h3 className="text-xl md:text-2xl font-semibold text-hunter-green mb-6 font-poppins">
-                  Send Us a Message
+                  Contact Information
                 </h3>
                 
-                <form onSubmit={handleSubmit} className="space-y-6">
-                  <div>
-                    <input
-                      type="text"
-                      name="name"
-                      placeholder="Your Name"
-                      value={formData.name}
-                      onChange={handleInputChange}
-                      className="w-full p-3 md:p-4 border-3 border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-warm-gold focus:border-warm-gold transition-all duration-200 font-poppins"
-                      required
-                    />
+                <div className="space-y-6">
+                  <div className="flex items-start space-x-4">
+                    <Mail className="w-6 h-6 text-warm-gold mt-1" />
+                    <div>
+                      <p className="font-semibold text-slate-gray font-poppins mb-1">Email</p>
+                      <p className="text-slate-gray font-poppins break-all">alkahafpublications@gmail.com</p>
+                    </div>
                   </div>
                   
-                  <div>
-                    <input
-                      type="email"
-                      name="email"
-                      placeholder="Your Email"
-                      value={formData.email}
-                      onChange={handleInputChange}
-                      className="w-full p-3 md:p-4 border-3 border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-warm-gold focus:border-warm-gold transition-all duration-200 font-poppins"
-                      required
-                    />
+                  <div className="flex items-start space-x-4">
+                    <Phone className="w-6 h-6 text-warm-gold mt-1" />
+                    <div>
+                      <p className="font-semibold text-slate-gray font-poppins mb-1">Phone</p>
+                      <p className="text-slate-gray font-poppins">+260: 777 542 408</p>
+                    </div>
                   </div>
                   
-                  <div>
-                    <textarea
-                      name="message"
-                      placeholder="Your Message"
-                      rows={5}
-                      value={formData.message}
-                      onChange={handleInputChange}
-                      className="w-full p-3 md:p-4 border-3 border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-warm-gold focus:border-warm-gold transition-all duration-200 resize-none font-poppins"
-                      required
-                    />
+                  <div className="flex items-start space-x-4">
+                    <MessageCircle className="w-6 h-6 text-warm-gold mt-1" />
+                    <div>
+                      <p className="font-semibold text-slate-gray font-poppins mb-1">WhatsApp</p>
+                      <p className="text-slate-gray font-poppins">+260: 777 542 408</p>
+                    </div>
                   </div>
                   
-                  <button
-                    type="submit"
-                    className="w-full bg-hunter-green text-white py-3 md:py-4 rounded-xl font-semibold shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105 border-3 border-hunter-green font-poppins"
-                  >
-                    Send Message
-                  </button>
-                </form>
+                  <div className="flex items-start space-x-4">
+                    <MapPin className="w-6 h-6 text-warm-gold mt-1" />
+                    <div>
+                      <p className="font-semibold text-slate-gray font-poppins mb-1">Location</p>
+                      <p className="text-slate-gray font-poppins">Lusaka, Zambia</p>
+                    </div>
+                  </div>
+                </div>
+
+                <div className="mt-8 pt-6 border-t border-gray-200">
+                  <div className="flex flex-col sm:flex-row gap-3">
+                    <a 
+                      href="mailto:alkahafpublications@gmail.com"
+                      className="flex-1 bg-hunter-green text-white py-3 px-4 rounded-xl font-semibold hover:bg-opacity-90 transition-all duration-200 border-3 border-hunter-green font-poppins text-center"
+                    >
+                      Send Email
+                    </a>
+                    <a 
+                      href="https://wa.me/260777542408"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="flex-1 bg-green-600 text-white py-3 px-4 rounded-xl font-semibold hover:bg-green-700 transition-all duration-200 border-3 border-green-600 font-poppins text-center"
+                    >
+                      WhatsApp
+                    </a>
+                  </div>
+                </div>
               </div>
             </div>
           </div>

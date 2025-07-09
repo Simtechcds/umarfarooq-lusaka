@@ -1,0 +1,25 @@
+
+[
+  {
+    "DAY": 1,
+    "MONTH": "JANUARY",
+    "Fajr": "05:10",
+    "Dhuhr": "13:00",
+    "Asr": "17:20",
+    "Esha": "20:20",
+    "Area / Region": "Kamwala",
+    "City": "Lusaka",
+    "Province": "Lusaka"
+  },
+  {
+    "DAY": 2,
+    "MONTH": "JANUARY",
+    "Fajr": "05:11",
+    "Dhuhr": "13:01",
+    "Asr": "17:21",
+    "Esha": "20:21",
+    "Area / Region": "Kamwala",
+    "City": "Lusaka",
+    "Province": "Lusaka"
+  }
+]

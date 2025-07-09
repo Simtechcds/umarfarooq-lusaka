@@ -1,18 +1,19 @@
+
 import React from 'react';
 import { Calendar } from 'lucide-react';
 
 const TaqweemSection = () => {
+  // Updated to match the new JSON structure
   const taqweemTimes = [
-    { event: 'Sehri Ends', time: '05:12' },
-    { event: 'Subah Sadiq', time: '05:17' },
-    { event: 'Sunrise', time: '06:34' },
+    { event: 'Suhoor Ends', time: '05:12' },
+    { event: 'Fajr', time: '05:17' },
+    { event: 'Sunrise Starts', time: '06:34' },
     { event: 'Ishraaq', time: '06:46' },
-    { event: 'Zawaal Start', time: '12:08' },
-    { event: 'Zawaal End', time: '12:14' },
-    { event: 'Asr Awwal', time: '16:11' },
-    { event: 'Sunset', time: '17:47' },
-    { event: 'Maghrib/Iftar', time: '17:50' },
-    { event: 'Esha Awwal', time: '19:04' }
+    { event: 'Zawaal Starts', time: '12:08' },
+    { event: 'Zuhr Starts', time: '12:14' },
+    { event: 'Asr (H)', time: '16:11' },
+    { event: 'Maghrib', time: '17:50' },
+    { event: 'Isha (H)', time: '19:04' }
   ];
 
   return (
@@ -64,7 +65,7 @@ const TaqweemSection = () => {
             </button>
             
             <p className="text-xs md:text-sm text-slate-gray bg-white/70 backdrop-blur-sm rounded-lg p-4 inline-block font-poppins">
-              <strong>Note:</strong> For exact prayer times, follow masjid Jama'ah timings.
+              <strong>Note:</strong> For exact prayer times, follow masjid Iqamah timings.
             </p>
           </div>
         </div>

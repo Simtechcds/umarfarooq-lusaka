@@ -17,7 +17,6 @@ const ContactSection = () => {
           </div>
           <p className="text-lg md:text-xl text-slate-gray font-poppins">Let's Stay Connected</p>
           
-          {/* Toggle Button */}
           <button
             onClick={() => setIsOpen(!isOpen)}
             className="mt-4 flex items-center justify-center mx-auto bg-hunter-green text-white px-6 py-2 rounded-xl font-semibold hover:bg-opacity-90 transition-all duration-200 border-3 border-hunter-green font-poppins"
@@ -34,94 +33,93 @@ const ContactSection = () => {
           </button>
         </div>
 
-        {/* Collapsible Content */}
         <div className={`transition-all duration-300 overflow-hidden ${isOpen ? 'max-h-screen opacity-100' : 'max-h-0 opacity-0'}`}>
-          <div className="max-w-6xl mx-auto border-3 border-hunter-green rounded-2xl p-6 md:p-8 glass-effect">
-            <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 md:gap-12">
-              <div className="space-y-8">
-                <div className="glass-effect rounded-xl p-6 md:p-8 shadow-lg border-3 border-hunter-green/20">
-                  <h3 className="text-xl md:text-2xl font-semibold text-hunter-green mb-6 font-poppins">
+          <div className="max-w-6xl mx-auto border-3 border-hunter-green rounded-2xl p-4 md:p-8 glass-effect">
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 md:gap-12">
+              <div className="space-y-6 md:space-y-8">
+                <div className="glass-effect rounded-xl p-4 md:p-6 shadow-lg border-3 border-hunter-green/20">
+                  <h3 className="text-lg md:text-2xl font-semibold text-hunter-green mb-4 md:mb-6 font-poppins">
                     Location & Details
                   </h3>
                   
-                  <div className="space-y-4">
+                  <div className="space-y-3 md:space-y-4">
                     <div className="flex items-start space-x-3">
-                      <MapPin className="w-5 md:w-6 h-5 md:h-6 text-warm-gold mt-1" />
-                      <div>
-                        <p className="font-semibold text-slate-gray font-poppins">Address:</p>
-                        <p className="text-slate-gray font-poppins">Chakwala Rd, Lusaka</p>
+                      <MapPin className="w-4 md:w-6 h-4 md:h-6 text-warm-gold mt-1 flex-shrink-0" />
+                      <div className="min-w-0 flex-1">
+                        <p className="font-semibold text-slate-gray font-poppins text-sm md:text-base">Address:</p>
+                        <p className="text-slate-gray font-poppins text-sm md:text-base break-words">Chakwala Rd, Lusaka</p>
                       </div>
                     </div>
                     
                     <div className="flex items-start space-x-3">
-                      <MapPin className="w-5 md:w-6 h-5 md:h-6 text-warm-gold mt-1" />
-                      <div>
-                        <p className="font-semibold text-slate-gray font-poppins">Plus Code:</p>
-                        <p className="text-slate-gray font-poppins">H7GQ+4C8</p>
+                      <MapPin className="w-4 md:w-6 h-4 md:h-6 text-warm-gold mt-1 flex-shrink-0" />
+                      <div className="min-w-0 flex-1">
+                        <p className="font-semibold text-slate-gray font-poppins text-sm md:text-base">Plus Code:</p>
+                        <p className="text-slate-gray font-poppins text-sm md:text-base">H7GQ+4C8</p>
                       </div>
                     </div>
                     
                     <div className="flex items-start space-x-3">
-                      <Calendar className="w-5 md:w-6 h-5 md:h-6 text-warm-gold mt-1" />
-                      <div>
-                        <p className="font-semibold text-slate-gray font-poppins">Established:</p>
-                        <p className="text-slate-gray font-poppins">December 26, 1997</p>
+                      <Calendar className="w-4 md:w-6 h-4 md:h-6 text-warm-gold mt-1 flex-shrink-0" />
+                      <div className="min-w-0 flex-1">
+                        <p className="font-semibold text-slate-gray font-poppins text-sm md:text-base">Established:</p>
+                        <p className="text-slate-gray font-poppins text-sm md:text-base">December 26, 1997</p>
                       </div>
                     </div>
                   </div>
 
-                  <div className="mt-6 pt-6 border-t border-gray-200">
-                    <button className="w-full bg-hunter-green text-white py-3 rounded-xl font-semibold hover:bg-opacity-90 transition-all duration-200 border-3 border-hunter-green font-poppins">
+                  <div className="mt-4 md:mt-6 pt-4 md:pt-6 border-t border-gray-200">
+                    <button className="w-full bg-hunter-green text-white py-2 md:py-3 rounded-xl font-semibold hover:bg-opacity-90 transition-all duration-200 border-3 border-hunter-green font-poppins text-sm md:text-base">
                       View on Google Maps
                     </button>
                   </div>
                 </div>
               </div>
 
-              <div className="glass-effect rounded-xl p-6 md:p-8 shadow-lg border-3 border-hunter-green/20">
-                <h3 className="text-xl md:text-2xl font-semibold text-hunter-green mb-6 font-poppins">
+              <div className="glass-effect rounded-xl p-4 md:p-6 shadow-lg border-3 border-hunter-green/20">
+                <h3 className="text-lg md:text-2xl font-semibold text-hunter-green mb-4 md:mb-6 font-poppins">
                   Contact Information
                 </h3>
                 
-                <div className="space-y-6">
-                  <div className="flex items-start space-x-4">
-                    <Mail className="w-6 h-6 text-warm-gold mt-1" />
-                    <div>
-                      <p className="font-semibold text-slate-gray font-poppins mb-1">Email</p>
-                      <p className="text-slate-gray font-poppins break-all">alkahafpublications@gmail.com</p>
+                <div className="space-y-4 md:space-y-6">
+                  <div className="flex items-start space-x-3">
+                    <Mail className="w-5 md:w-6 h-5 md:h-6 text-warm-gold mt-1 flex-shrink-0" />
+                    <div className="min-w-0 flex-1">
+                      <p className="font-semibold text-slate-gray font-poppins mb-1 text-sm md:text-base">Email</p>
+                      <p className="text-slate-gray font-poppins break-all text-sm md:text-base">alkahafpublications@gmail.com</p>
                     </div>
                   </div>
                   
-                  <div className="flex items-start space-x-4">
-                    <Phone className="w-6 h-6 text-warm-gold mt-1" />
-                    <div>
-                      <p className="font-semibold text-slate-gray font-poppins mb-1">Phone</p>
-                      <p className="text-slate-gray font-poppins">+260: 777 542 408</p>
+                  <div className="flex items-start space-x-3">
+                    <Phone className="w-5 md:w-6 h-5 md:h-6 text-warm-gold mt-1 flex-shrink-0" />
+                    <div className="min-w-0 flex-1">
+                      <p className="font-semibold text-slate-gray font-poppins mb-1 text-sm md:text-base">Phone</p>
+                      <p className="text-slate-gray font-poppins text-sm md:text-base">+260: 777 542 408</p>
                     </div>
                   </div>
                   
-                  <div className="flex items-start space-x-4">
-                    <MessageCircle className="w-6 h-6 text-warm-gold mt-1" />
-                    <div>
-                      <p className="font-semibold text-slate-gray font-poppins mb-1">WhatsApp</p>
-                      <p className="text-slate-gray font-poppins">+260: 777 542 408</p>
+                  <div className="flex items-start space-x-3">
+                    <MessageCircle className="w-5 md:w-6 h-5 md:h-6 text-warm-gold mt-1 flex-shrink-0" />
+                    <div className="min-w-0 flex-1">
+                      <p className="font-semibold text-slate-gray font-poppins mb-1 text-sm md:text-base">WhatsApp</p>
+                      <p className="text-slate-gray font-poppins text-sm md:text-base">+260: 777 542 408</p>
                     </div>
                   </div>
                   
-                  <div className="flex items-start space-x-4">
-                    <MapPin className="w-6 h-6 text-warm-gold mt-1" />
-                    <div>
-                      <p className="font-semibold text-slate-gray font-poppins mb-1">Location</p>
-                      <p className="text-slate-gray font-poppins">Lusaka, Zambia</p>
+                  <div className="flex items-start space-x-3">
+                    <MapPin className="w-5 md:w-6 h-5 md:h-6 text-warm-gold mt-1 flex-shrink-0" />
+                    <div className="min-w-0 flex-1">
+                      <p className="font-semibold text-slate-gray font-poppins mb-1 text-sm md:text-base">Location</p>
+                      <p className="text-slate-gray font-poppins text-sm md:text-base">Lusaka, Zambia</p>
                     </div>
                   </div>
                 </div>
 
-                <div className="mt-8 pt-6 border-t border-gray-200">
-                  <div className="flex flex-col sm:flex-row gap-3">
+                <div className="mt-6 md:mt-8 pt-4 md:pt-6 border-t border-gray-200">
+                  <div className="flex flex-col gap-3">
                     <a 
                       href="mailto:alkahafpublications@gmail.com"
-                      className="flex-1 bg-hunter-green text-white py-3 px-4 rounded-xl font-semibold hover:bg-opacity-90 transition-all duration-200 border-3 border-hunter-green font-poppins text-center"
+                      className="bg-hunter-green text-white py-2 md:py-3 px-4 rounded-xl font-semibold hover:bg-opacity-90 transition-all duration-200 border-3 border-hunter-green font-poppins text-center text-sm md:text-base"
                     >
                       Send Email
                     </a>
@@ -129,7 +127,7 @@ const ContactSection = () => {
                       href="https://wa.me/260777542408"
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="flex-1 bg-green-600 text-white py-3 px-4 rounded-xl font-semibold hover:bg-green-700 transition-all duration-200 border-3 border-green-600 font-poppins text-center"
+                      className="bg-green-600 text-white py-2 md:py-3 px-4 rounded-xl font-semibold hover:bg-green-700 transition-all duration-200 border-3 border-green-600 font-poppins text-center text-sm md:text-base"
                     >
                       WhatsApp
                     </a>

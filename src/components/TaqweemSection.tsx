@@ -57,11 +57,14 @@ const TaqweemSection = () => {
     const currentMonth = today.toLocaleString('en-US', { month: 'long' }).toUpperCase();
     const cacheKey = `taqweem_times_${today.getFullYear()}_${today.getMonth()}_${today.getDate()}`;
     
+    console.log(`Today is: ${currentDay} ${currentMonth} ${today.getFullYear()}`);
+    
     // Check if we already have today's data cached
     const cachedData = localStorage.getItem(cacheKey);
     if (cachedData) {
       const cached = JSON.parse(cachedData);
       setTaqweemTimes(cached);
+      console.log('Using cached times for today:', cached);
       return;
     }
 
@@ -69,15 +72,19 @@ const TaqweemSection = () => {
       // Load static taqweem data
       const taqweemResponse = await fetch('/data/taqweem-times.json');
       const taqweemData: TaqweemData = await taqweemResponse.json();
+      console.log('Loaded taqweem data:', taqweemData);
 
       // Load masjid prayer times to find today's data
       const masjidResponse = await fetch('/data/masjid-prayer-times.json');
       const masjidData: MasjidPrayerTime[] = await masjidResponse.json();
+      console.log('Loaded masjid data:', masjidData);
 
       // Find today's masjid times
       const todayMasjidTimes = masjidData.find(entry => 
         entry.DAY === currentDay && entry.MONTH === currentMonth
       );
+      
+      console.log('Today\'s masjid times:', todayMasjidTimes);
 
       // Use masjid times if available, otherwise fall back to taqweem data
       const maghribTime = todayMasjidTimes ? '17:50' : taqweemData.Maghrib;
@@ -96,6 +103,7 @@ const TaqweemSection = () => {
         { event: 'Esha Awwal', time: todayMasjidTimes?.Esha || taqweemData["Isha (H)"] }
       ];
 
+      console.log('Final updated times for today:', updatedTimes);
       setTaqweemTimes(updatedTimes);
       
       // Cache today's data
@@ -118,10 +126,30 @@ const TaqweemSection = () => {
   }, []);
 
   const handleDownload = (fileName: string) => {
+    // Check if PDF file exists
     const link = document.createElement('a');
     link.href = `/PDF/${fileName}`;
     link.download = fileName;
+    
+    // Add error handling for PDF downloads
+    link.onclick = (e) => {
+      // Test if the file exists by making a HEAD request
+      fetch(`/PDF/${fileName}`, { method: 'HEAD' })
+        .then(response => {
+          if (!response.ok) {
+            e.preventDefault();
+            alert(`Sorry, ${fileName} is not available for download. Please contact us for the latest timetable.`);
+          }
+        })
+        .catch(() => {
+          e.preventDefault();
+          alert(`Sorry, ${fileName} is not available for download. Please contact us for the latest timetable.`);
+        });
+    };
+    
+    document.body.appendChild(link);
     link.click();
+    document.body.removeChild(link);
   };
 
   return (
@@ -150,6 +178,9 @@ const TaqweemSection = () => {
             </h2>
           </div>
           <p className="text-lg md:text-xl text-slate-gray font-poppins">For Spiritual Awareness & Fasting Guidance</p>
+          <p className="text-sm md:text-base text-slate-gray font-poppins mt-2">
+            Today: {new Date().toLocaleDateString('en-US', { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' })}
+          </p>
         </div>
 
         <div className="max-w-4xl mx-auto">
@@ -187,7 +218,7 @@ const TaqweemSection = () => {
             </div>
             
             <p className="text-xs md:text-sm text-slate-gray bg-white/70 backdrop-blur-sm rounded-lg p-4 inline-block font-poppins">
-              <strong>Note:</strong> For exact prayer times, follow masjid Iqamah timings.
+              <strong>Note:</strong> For exact prayer times, follow masjid Iqamah timings. PDF downloads require internet connection.
             </p>
           </div>
         </div>

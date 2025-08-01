@@ -5,8 +5,8 @@ import HeroSection from '../components/HeroSection';
 import PrayerTimes from '../components/PrayerTimes';
 import AboutSection from '../components/AboutSection';
 import TaqweemSection from '../components/TaqweemSection';
-import LiveStreamSection from '../components/LiveStreamSection';
 import ContactSection from '../components/ContactSection';
+import LiveStreamSection from '../components/LiveStreamSection';
 import Footer from '../components/Footer';
 
 const Index = () => {
@@ -17,8 +17,8 @@ const Index = () => {
       <PrayerTimes />
       <AboutSection />
       <TaqweemSection />
-      <LiveStreamSection />
       <ContactSection />
+      <LiveStreamSection />
       <Footer />
     </div>
   );

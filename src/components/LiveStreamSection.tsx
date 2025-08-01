@@ -1,4 +1,3 @@
-
 import React, { useState, useEffect, useRef } from 'react';
 import { Radio, ExternalLink, Volume2, VolumeX } from 'lucide-react';
 
@@ -164,8 +163,8 @@ const LiveStreamSection = () => {
             </div>
 
             <p className="text-xs md:text-sm text-slate-gray bg-white/70 backdrop-blur-sm rounded-lg p-4 mt-4 text-center font-poppins">
-              <strong>Note:</strong> Live stream availability depends on mosque activities. 
-              Visit the source page for schedules and recordings.
+              <strong>Note:</strong> Stream goes live during masjid activity. 
+              Visit LiveMasjid for past recordings.
             </p>
           </div>
         </div>
